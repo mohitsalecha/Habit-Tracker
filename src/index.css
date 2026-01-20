@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+    :root {
+        color-scheme: light;
+    }
+
+    .dark {
+        color-scheme: dark;
+    }
+
+    button,
+    [role="button"],
+    select,
+    input[type="submit"],
+    input[type="reset"],
+    input[type="button"] {
+        cursor: pointer;
+    }
+}
